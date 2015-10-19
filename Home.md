@@ -202,4 +202,4 @@ The concept in which we can perform a single action by different ways is called 
 
 1. compile time: 2. run time:
 
-There are two types of polymorphism in java: compile time polymorphism and runtime polymorph
+There are two types of polymorphism in java: compile time polymorphism and runtime polymorphism. We can perform polymorphism in java by method overloading and method overriding.
